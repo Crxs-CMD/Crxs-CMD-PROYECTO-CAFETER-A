@@ -1,0 +1,62 @@
+[
+{
+    "nombre": "Café de Wilton Benítez – Finca Paraíso 92 (Cauca) (1.lb)",
+    "precio": 290,
+    "imagen": "foto1.jpg",
+    "descripcion": "Destaca por sus sofisticados procesos de tecnología química y fermentaciones anaeróbicas controladas que generan perfiles exóticos de sabor incomparables."
+},
+{
+    "nombre": "Café de Víctor Ramírez (Pitalito, Huila) (1 lb)",
+    "precio": 1850,
+    "imagen": "foto2.jpg",
+    "descripcion": "Un café variedad Geisha con proceso de tostión especial que asombró a los jueces por sus tonos cítricos y notas profundas a uva."
+},
+{
+    "nombre": "Finca El Porvenir – Cecilia Almonacid (Palestina, Huila) (1 lb)",
+    "precio": 150,
+    "imagen": "foto3.jpg",
+    "descripcion": "Variedad Geisha Honey que se llevó los máximos honores por su acidez brillante, balance y consistencia impecable."
+},
+{
+    "nombre": "La Mejor Taza Nariño – Finca de Especialidad (Nariño) (1 lb)",
+    "precio": 230,
+    "imagen": "foto4.jpg",
+    "descripcion": "Cafés cultivados a alturas extremas en Nariño, conocidos por su alta concentración de azúcares y acidez volcánica."
+},
+{
+    "nombre": "Finca El Obraje – Pablo Guerrero (Tangua, Nariño) (1 lb)",
+    "precio": 210,
+    "imagen": "foto5.jpg",
+    "descripcion": "Variedad Geisha procesada de manera artesanal y meticulosa, alcanzando un puntaje presidencial superior a 90."
+},
+{
+    "nombre": "Café Quindío Variedad Geisha",
+    "precio": 198,
+    "imagen": "foto6.jpg",
+    "descripcion": "Son cafés de colección con un enfoque de impacto social. Destacan por sus notas a frutas exóticas (como mandarina o maracuyá), perfiles muy limpios y una trazabilidad absoluta de la finca."
+},
+{
+    "nombre": "Café Cultor (Edición Mandarina Queen / Exóticos)",
+    "precio": 170,
+    "imagen": "foto7.jpg",
+    "descripcion": "Destaca por su innovación radical en fermentaciones. Tienen perfiles muy vibrantes, complejos y con un cuerpo medio-alto, ideales para quienes buscan notas intensas que recuerdan a licores o frutas maduras."
+},
+{
+    "nombre": "Libertario Coffee (Ediciones Fuego / Aire Geisha):",
+    "precio": 100,
+    "imagen": "foto8.jpg",
+    "descripcion": "Es la máxima expresión de la consistencia. Mantiene su famoso cuerpo cremoso y sedoso con un balance perfecto, pero en sus ediciones especiales intensifica las notas dulces a chocolate premium y miel."
+},
+{
+    "nombre": "San Alberto (Edición Limitada / Gran Reserva):",
+    "precio": 70,
+    "imagen": "foto9.jpg",
+    "descripcion": "Son cafés seleccionados minuciosamente que se alejan de su sabor comercial. Ofrecen una acidez brillante, notas florales o frutales muy marcadas y un empaque premium diseñado para conservar la frescura al máximo."
+},
+{
+    "nombre": "Juan Valdez (Edición Colina / Selección del Director):",
+    "precio": 15,
+    "imagen": "foto10.jpg",
+    "descripcion": "Es el café premium de consumo diario por excelencia. Se caracteriza por un perfil clásico colombiano muy bien ejecutado: cuerpo balanceado, amargor bajo, acidez media y notas tradicionales a caramelo y frutos secos."
+}
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Premium</title>
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+<div id="app"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+<div class="modal-content">
+<span onclick="close_modal()" class="close">&times;</span>
+<img id="modal-img" width="100%" alt="café">
+<h2 id="modal-title"></h2>
+<p id="modal-desc"></p>
+</div>
+</div>
+
+<!-- UI GLOBAL -->
+<div class="cart-floating" onclick="open_dashboard_focus()">
+🛒
+<span id="cart-count">0</span>
+</div>
+
+<div id="overlay"></div>
+
+<!-- SCRIPT no se le olvide martín haha -->
+<script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
